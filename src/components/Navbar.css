@@ -1,0 +1,58 @@
+/* src/components/Navbar.css
+   Only the NEW rules needed for the logout button/auth area are included
+   here in full. If you already have your own Navbar.css, just append the
+   ".navbar-auth", ".navbar-username" and ".logout-btn" rules below into it —
+   no need to replace your existing navbar styling. */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* --- Auth area (top-right of navbar) --- */
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.navbar-username {
+  color: var(--light-blue, #a8daf9);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1.5px solid var(--light-blue, #a8daf9);
+  background: transparent;
+  color: var(--white, #fff);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.logout-btn:hover {
+  background: var(--light-blue, #a8daf9);
+  color: var(--primary, #001f3f);
+  transform: translateY(-1px);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  .navbar-username {
+    display: none; /* save space on small screens, keep just the button */
+  }
+}

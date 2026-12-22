@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  background: #f4f8fb;
+}
+
+/* 🔵 TOP BAR */
+.top-bar {
+  background: #0a2540;
+  color: #fff;
+  padding: 8px 0;
+  font-weight: 600;
+}
+.top-content {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+}
+.service-no {
+  color: #4fc3f7;
+  text-decoration: none;
+  font-weight: 700;
+}
+.service-no:hover {
+  color: #81d4fa;
+}
+
+/* 🔵 HEADER */
+.header {
+  background: linear-gradient(to bottom, #ffffff, #e3f2fd);
+  border-bottom: 4px solid #1976d2;
+}
+
+/* 🔵 TITLE */
+.title-box {
+  background: linear-gradient(135deg, #0a2540, #1976d2);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* 🔵 IMAGES */
+.personality-img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 3px solid #1976d2;
+  object-fit: cover;
+  box-shadow: 0 0 12px #64b5f6;
+}
+
+/* 🔵 NAV */
+.nav-bar {
+  background: #e3f2fd;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-item {
+  color: #0a2540;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.nav-item:hover {
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+}
+
+/* 🔵 DROPDOWN */
+.dropdown {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #bbdefb;
+}
+
+.dropdown a:hover {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+/* 🔵 MOBILE */
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+    background: #fff;
+  }
+}

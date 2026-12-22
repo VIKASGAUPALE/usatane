@@ -1,0 +1,143 @@
+/* vikas.css - विकास कामे पेजसाठी नवीन CSS (Navy & Light Blue Theme) */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap');
+
+.vikas-container {
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.vikas-title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #001f3f; /* Navy Blue */
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.vikas-title::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 5px;
+  background: linear-gradient(to right, #004b8d, #a8daf9); /* Navy to Light Blue */
+  border-radius: 5px;
+}
+
+.vikas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+}
+
+.vikas-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 31, 63, 0.08); /* Navy subtle shadow */
+  transition: all 0.35s ease;
+  border: 1px solid #cce4ff; /* Very light blue border */
+}
+
+.vikas-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 75, 141, 0.15); /* Medium navy shadow */
+  border-color: #a8daf9; /* Light Blue on hover */
+}
+
+.work-image-wrapper {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+.work-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.vikas-card:hover .work-image {
+  transform: scale(1.08);
+}
+
+/* Optional subtle overlay on hover for better look */
+.work-image-wrapper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent, rgba(0, 31, 63, 0.15));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.vikas-card:hover .work-image-wrapper::after {
+  opacity: 1;
+}
+
+.work-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #001f3f; /* Navy Blue */
+  padding: 20px 20px 10px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.work-desc {
+  font-size: 1.05rem;
+  color: #444;
+  padding: 0 20px 15px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.work-year {
+  font-size: 0.95rem;
+  color: #666;
+  padding: 0 20px 20px;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* फोटो नसलेल्या cards साठी extra padding */
+.vikas-card:not(:has(.work-image-wrapper)) {
+  padding: 25px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .vikas-title {
+    font-size: 2rem;
+  }
+
+  .vikas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-image-wrapper {
+    height: 200px;
+  }
+
+  .work-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .vikas-container {
+    padding: 0 15px;
+    margin: 20px auto;
+  }
+
+  .work-image-wrapper {
+    height: 180px;
+  }
+}

@@ -1,0 +1,310 @@
+/* src/components/Login.css
+   Theme variables reused from your existing site (found in your build's
+   compiled CSS). If your project already defines these as global CSS
+   variables (e.g. in index.css / App.css), you can delete the :root block
+   below and this file will automatically inherit them. Keeping it here too
+   just makes Login.jsx safe to drop in standalone. */
+
+:root {
+  --primary: #001f3f;
+  --secondary: #004b8d;
+  --light-blue: #a8daf9;
+  --very-light-blue: #f0f8ff;
+  --gray: #444;
+  --light: #f8f9fa;
+  --white: #fff;
+}
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 24px;
+  font-family: "Noto Sans Devanagari", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 55%, var(--primary) 100%);
+}
+
+/* Subtle decorative diagonal pattern in the background for a premium,
+   official feel — pure CSS, no image dependency. */
+.login-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.035) 0px,
+      rgba(255, 255, 255, 0.035) 2px,
+      transparent 2px,
+      transparent 26px
+    );
+  pointer-events: none;
+}
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--light-blue) 0%, transparent 70%);
+  opacity: 0.25;
+}
+
+.login-page::after {
+  content: "";
+  position: absolute;
+  bottom: -140px;
+  left: -140px;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--light-blue) 0%, transparent 70%);
+  opacity: 0.2;
+}
+
+/* ===== Card ===== */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  border-radius: 18px;
+  padding: 40px 36px 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  animation: loginCardIn 0.5s ease both;
+}
+
+@keyframes loginCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ===== Header ===== */
+.login-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-emblem {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  box-shadow: 0 8px 20px rgba(0, 31, 63, 0.35);
+}
+
+.login-title {
+  margin: 0 0 4px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 0.2px;
+}
+
+.login-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+/* ===== Form ===== */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.login-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #d8e6f5;
+  border-radius: 10px;
+  background: var(--very-light-blue);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.login-input-wrapper:focus-within {
+  border-color: var(--secondary);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(0, 75, 141, 0.12);
+}
+
+.login-input-icon {
+  flex-shrink: 0;
+  margin-left: 12px;
+  color: var(--secondary);
+  opacity: 0.8;
+}
+
+.login-input-wrapper input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 12px 12px;
+  font-size: 0.95rem;
+  color: var(--primary);
+  font-family: inherit;
+}
+
+.login-input-wrapper input::placeholder {
+  color: #93a5b8;
+}
+
+.login-input-wrapper input:disabled {
+  opacity: 0.6;
+}
+
+.login-eye-toggle {
+  flex-shrink: 0;
+  margin-right: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--secondary);
+  opacity: 0.75;
+  border-radius: 6px;
+  transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.login-eye-toggle:hover {
+  opacity: 1;
+  background: rgba(0, 75, 141, 0.08);
+}
+
+/* ===== Error message ===== */
+.login-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fdecec;
+  color: #b3261e;
+  border: 1px solid #f3c6c4;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  animation: loginErrorIn 0.25s ease both;
+}
+
+@keyframes loginErrorIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-error svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ===== Submit button ===== */
+.login-submit {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  box-shadow: 0 10px 22px rgba(0, 31, 63, 0.3);
+}
+
+.login-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(0, 31, 63, 0.38);
+}
+
+.login-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.login-submit:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.login-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid rgba(255, 255, 255, 0.4);
+  border-top-color: var(--white);
+  border-radius: 50%;
+  animation: loginSpin 0.7s linear infinite;
+}
+
+@keyframes loginSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===== Footer note ===== */
+.login-footer-note {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--gray);
+  opacity: 0.8;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 32px 22px 26px;
+    border-radius: 14px;
+  }
+
+  .login-title {
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .login-card {
+    max-width: 440px;
+    padding: 46px 42px 36px;
+  }
+}

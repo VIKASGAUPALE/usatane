@@ -1,0 +1,114 @@
+.footer {
+  background-color: #0b3d2e;
+  color: #ffffff;
+  padding: 30px 15px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= Social Section ================= */
+.social-section h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ================= Footer Links ================= */
+.footer-links {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ================= Credit Section ================= */
+.credit {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+/* ================= Government Logos ================= */
+.gov-logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.gov-logos img {
+  max-height: 55px;
+  max-width: 110px;
+  object-fit: contain;
+}
+
+/* ================= Tablet Responsive ================= */
+@media (max-width: 768px) {
+  .social-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .credit {
+    font-size: 12.5px;
+    padding: 0 10px;
+  }
+
+  .gov-logos img {
+    max-height: 50px;
+  }
+}
+
+/* ================= Mobile Responsive ================= */
+@media (max-width: 480px) {
+  .social-section h3 {
+    font-size: 18px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+
+  .credit {
+    font-size: 12px;
+  }
+
+  .gov-logos img {
+    max-height: 45px;
+    max-width: 90px;
+  }
+}

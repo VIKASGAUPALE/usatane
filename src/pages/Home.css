@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #001f3f;          /* Navy Blue - मुख्य dark color */
+  --secondary: #004b8d;        /* Medium Navy - accents, hover */
+  --light-blue: #a8daf9;       /* Light Blue - highlights, buttons */
+  --very-light-blue: #f0f8ff;  /* Backgrounds, subtle sections */
+  --dark: #001f3f;             /* Text मुख्य */
+  --gray: #444;
+  --light: #f8f9fa;
+  --white: #ffffff;
+} 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  color: var(--dark);
+  background: var(--very-light-blue);  /* हलका light blue tint */
+  line-height: 1.6;
+}
+
+/* Marquee */
+.marquee-wrapper {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.marquee {
+  white-space: nowrap;
+  font-size: 1.1rem;
+  font-weight: 600;
+  animation: marquee 18s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 75vh;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.4s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 31, 63, 0.65);  /* Navy overlay */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 900px;
+  padding: 30px;
+}
+
+.hero h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: var(--light-blue);
+  color: var(--primary);  /* Navy text on light blue */
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  transition: all 0.35s ease;
+  border: 2px solid var(--primary);
+}
+
+.hero-btn:hover {
+  background: var(--secondary);
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 75, 141, 0.4);
+}
+
+/* Section */
+.section {
+  padding: 70px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: var(--white);
+}
+
+.title {
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.title::after {
+  content: '';
+  width: 90px;
+  height: 5px;
+  background: var(--light-blue);
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.state-title {
+  text-align: center;
+  font-size: 1.9rem;
+  color: var(--secondary);
+  margin: 20px 0 30px;
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin: 40px 0 25px;
+}
+
+/* Leaders Grid (State Ministers) */
+.state-leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  margin-bottom: 60px;
+}
+
+/* Local Leaders + Table Layout */
+.local-leaders-and-table {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.local-leaders {
+  flex: 1;
+  min-width: 200px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Common Leader Card Styles */
+.leader-card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 20px 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+  transition: all 0.4s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 31, 63, 0.15);
+}
+
+.leader-img {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid;
+  position: relative;
+  animation: glowPulse 5s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 18px rgba(0, 31, 63, 0.5), 0 0 38px rgba(168, 218, 249, 0.4); }
+  50% { box-shadow: 0 0 45px rgba(0, 75, 141, 0.9), 0 0 75px rgba(168, 218, 249, 0.75); }
+}
+
+.leader-img::after {
+  content: '';
+  position: absolute;
+  inset: -140%;
+  background: linear-gradient(120deg, transparent 40%, rgba(168, 218, 249, 0.6) 50%, transparent 60%);
+  animation: rayShine 4.2s linear infinite;
+}
+
+@keyframes rayShine {
+  0% { transform: translateX(-160%) rotate(30deg); }
+  100% { transform: translateX(260%) rotate(30deg); }
+}
+
+/* Individual Border Colors */
+.sarpanch-card .leader-img { border-color: var(--primary); }
+.upsarpanch-card .leader-img { border-color: var(--light-blue); }
+.sachiv-card .leader-img { border-color: var(--secondary); }
+.state-leader .leader-img { border-color: var(--primary); }
+
+.leader-card h3 {
+  font-size: 1.35rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.leader-card p {
+  font-size: 1.05rem;
+  color: var(--gray);
+  font-weight: 500;
+}
+
+/* Members Table */
+.members-table-container {
+  flex: 2;
+  min-width: 400px;
+  background: var(--white);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: var(--primary);
+  color: white;
+  padding: 16px;
+  font-weight: 600;
+}
+
+td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+  background: var(--very-light-blue);
+}
+
+tr:hover {
+  background: #e6f2ff;  /* हलका light blue hover */
+}
+
+/* Vision Section */
+.vision-section {
+  margin-top: 60px;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.vision-card {
+  background: var(--white);
+  padding: 30px 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: all 0.35s ease;
+}
+
+.vision-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 75, 141, 0.2);
+}
+
+.vision-icon {
+  font-size: 3.8rem;
+  margin-bottom: 15px;
+  display: block;
+  color: var(--light-blue);
+}
+
+.vision-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.vision-card p {
+  color: var(--gray);
+}
+
+/* Map Section */
+.map-section {
+  padding: 60px 20px;
+  background: var(--white);
+  text-align: center;
+}
+
+.map-title {
+  font-size: 2.4rem;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.map-subtitle {
+  font-size: 1.15rem;
+  color: var(--gray);
+  margin-bottom: 30px;
+}
+
+.map-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+  border: 2px solid var(--light-blue);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .local-leaders-and-table {
+    flex-direction: column;
+  }
+  .local-leaders {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero { height: 60vh; }
+  .hero h1 { font-size: 2.8rem; }
+  .hero p { font-size: 1.4rem; }
+  .title { font-size: 2.2rem; }
+  .state-title { font-size: 1.6rem; }
+}

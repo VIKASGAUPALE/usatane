@@ -1,0 +1,201 @@
+/* --- Global Styles and Typography (सामान्य स्टाईल आणि फॉन्ट) --- */
+.about-us-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Devanagari प्राधान्य */
+    line-height: 1.7;
+    color: #001f3f; /* Navy text */
+    background-color: #f0f8ff; /* Very light blue background */
+}
+
+/* --- Headers and Titles (शीर्षके) --- */
+.page-header h1 {
+    color: #001f3f; /* Navy Blue */
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    border-bottom: 4px solid #a8daf9; /* Light Blue border */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.page-intro {
+    font-size: 1.15em;
+    color: #004b8d; /* Medium Navy */
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    color: #001f3f; /* Navy */
+    font-size: 2em;
+    border-left: 5px solid #a8daf9; /* Light Blue left border */
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    color: #004b8d; /* Medium Navy */
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+/* --- Section Design (विभाग डिझाइन) --- */
+.section {
+    padding: 30px 0;
+    margin-bottom: 20px;
+}
+
+.bg-light {
+    background-color: #e6f0ff; /* Very light blue */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 31, 63, 0.05); /* Navy subtle shadow */
+}
+
+/* --- Vision Cards (दृष्टी कार्ड्स) --- */
+.vision-cards-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.vision-card {
+    flex: 1;
+    min-width: 250px;
+    padding: 25px;
+    border: 1px solid #cce4ff; /* Light blue border */
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 15px rgba(0, 31, 63, 0.08);
+    transition: all 0.3s ease;
+}
+
+.vision-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 75, 141, 0.15); /* Medium navy shadow */
+    border-color: #a8daf9;
+}
+
+.vision-icon {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #001f3f; /* Navy */
+}
+
+.vision-title {
+    font-weight: 600;
+    color: #004b8d; /* Medium Navy */
+    margin-top: 0;
+}
+
+/* --- Services List (सेवांची यादी) --- */
+.service-list {
+    list-style-type: none;
+    padding-left: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.service-item {
+    background-color: #e6f0ff; /* Light blue bg */
+    padding: 15px 20px;
+    border-left: 6px solid #001f3f; /* Navy left border */
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.service-item:hover {
+    background-color: #a8daf9; /* Light Blue hover */
+    color: #001f3f;
+}
+
+/* --- Sarpanch Section (सरपंच विभाग) --- */
+.sarpanch-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.sarpanch-card {
+    background-color: #ffffff;
+    border: 1px solid #cce4ff;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 0 auto;
+    max-width: 800px;
+    box-shadow: 0 6px 20px rgba(0, 31, 63, 0.08);
+}
+
+.sarpanch-name {
+    color: #001f3f; /* Navy */
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+.sarpanch-slogan {
+    font-style: italic;
+    font-weight: bold;
+    color: #004b8d;
+    margin-bottom: 20px;
+}
+
+.sarpanch-message {
+    color: #333;
+}
+
+/* --- Success Stories & Investment (यशोगाथा आणि गुंतवणूक) --- */
+.story-list, .investment-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.story-item, .investment-item {
+    padding: 20px;
+    border: 1px solid #cce4ff;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 75, 141, 0.1);
+}
+
+.story-item h4, .investment-item h4 {
+    color: #001f3f; /* Navy */
+    margin-top: 0;
+    font-size: 1.2em;
+}
+
+/* --- Footer (तळटीप) --- */
+.page-footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 2px dashed #cce4ff; /* Light blue dashed */
+}
+
+.closing-note {
+    font-weight: 700;
+    color: #001f3f;
+    font-size: 1.1em;
+}
+
+/* --- Media Queries (Responsive Design) --- */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2em;
+    }
+    
+    .vision-cards-container {
+        flex-direction: column;
+    }
+
+    .story-list, .investment-list {
+        grid-template-columns: 1fr;
+    }
+
+    .bg-light {
+        padding: 20px;
+    }
+}
