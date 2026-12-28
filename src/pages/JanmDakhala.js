@@ -34,7 +34,7 @@ const JanmDakhala = () => {
 
   return (
     <div style={styles.container}>
-      <h2 style={styles.title}>जन्म दाखला (Birth Certificate)</h2>
+      <h1 style={styles.title}>जन्म दाखला (Birth Certificate)</h1>
       <p style={styles.description}>
         ग्रामपंचायतीकडून दिलेल्या जन्म प्रमाणपत्राची नोंद येथे करता येईल.
       </p>

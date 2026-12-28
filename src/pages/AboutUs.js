@@ -38,8 +38,7 @@ const aboutUsData = {
       "उपसरपंच : सौ.नीलिमा योगेश माढवी",
       "ग्रामसेवक : श्री. प्रदीप भास्कर केदार ",
       "कार्यालय संपर्क : 9082444299",
-      "ईमेल : @gmail.com",
-      "पत्ता : ग्रामपंचायत उसाटणे,ता.अंबरनाथ जि. ठाणे, महाराष्ट्र, पिन - 421312"
+      "पत्ता : ग्रामपंचायत उसाटणे, ता. अंबरनाथ, जि. ठाणे, महाराष्ट्र, पिन - 421312"
     ]
   },
 
@@ -106,7 +105,7 @@ const aboutUsData = {
 const VisionItem = ({ icon, title, description }) => (
   <div className="vision-card">
     <div className="vision-icon">{icon}</div>
-    <h4>{title}</h4>
+    <h3>{title}</h3>
     <p>{description}</p>
   </div>
 );
@@ -187,7 +186,7 @@ const AboutUs = () => {
           <div className="gav-info-grid">
             {aboutUsData.statistics.data.map((item, index) => (
               <div key={index} className="gav-info-card">
-                <h4>{item.label}</h4>
+                <h3>{item.label}</h3>
                 <p style={{fontWeight:"bold", color:"#0b5ed7"}}>
                   {item.value}
                 </p>
@@ -224,8 +223,8 @@ const AboutUs = () => {
         <p>© 2026  ग्रामपंचायत उसाटणे| सर्व हक्क राखीव</p>
         <p>
           
-          <a href="https://gpusatane.in" >
-            gpusatane.in
+          <a href="https://usatane.vercel.app/" >
+            usatane.vercel.app
           </a>
         </p>
       </footer>

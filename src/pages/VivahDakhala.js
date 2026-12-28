@@ -35,7 +35,7 @@ const VivahDakhala = () => {
 
   return (
     <div style={styles.container}>
-      <h2 style={styles.title}>विवाह दाखला (Marriage Certificate)</h2>
+      <h1 style={styles.title}>विवाह दाखला (Marriage Certificate)</h1>
       <p style={styles.description}>येथे विवाह प्रमाणपत्राची नोंद केली जाते.</p>
 
       {/* Form */}

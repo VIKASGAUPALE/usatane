@@ -54,7 +54,7 @@ const Gallery = () => {
 
   return (
     <div className="gallery-container">
-      <h2 className="gallery-title">📸 गावाचा विकास – छायाचित्रांतून</h2>
+      <h1 className="gallery-title">📸 गावाचा विकास – छायाचित्रांतून</h1>
 
       {/* 🎥 Video Button */}
       <div className="certificate-btn-box">
@@ -74,7 +74,14 @@ const Gallery = () => {
             key={index}
             onClick={() => openImagePopup(images, index)}
           >
-            <img src={src} alt={`Gallery ${index + 1}`} />
+            <img
+              src={src}
+              alt={`उसाटणे गाव विकास छायाचित्र ${index + 1}`}
+              width="1600"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         ))}
       </div>
@@ -100,7 +107,7 @@ const Gallery = () => {
           ) : (
             <img
               src={popupImages[currentIndex]}
-              alt="popup"
+              alt="उसाटणे गाव विकासाचे मोठे छायाचित्र"
               className="popup-img"
             />
           )}

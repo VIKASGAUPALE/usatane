@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import "./Home.css";
 
 const Home = () => {
@@ -81,7 +82,7 @@ const Home = () => {
   ];
 
   const SafeImage = ({ src, alt }) => {
-    const fallback = "https://via.placeholder.com/300x300/D3D3D3/666666?text=फोटो+नाही";
+    const fallback = "/images/sj1.jpg";
     const [img, setImg] = useState(src);
 
     return (
@@ -90,6 +91,10 @@ const Home = () => {
         alt={alt}
         onError={() => setImg(fallback)}
         style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        width="300"
+        height="300"
+        loading="lazy"
+        decoding="async"
       />
     );
   };
@@ -99,7 +104,7 @@ const Home = () => {
       {/* Marquee */}
       <div className="marquee-wrapper">
         <div className="marquee">
-          ग्रामपंचायत उसाटणे | पंचायत समिती अंबरनाथ, जि. ठाणे | संपर्क: 8080658326
+          ग्रामपंचायत उसाटणे | पंचायत समिती अंबरनाथ, जि. ठाणे | संपर्क: 9082444299
         </div>
       </div>
 
@@ -116,7 +121,7 @@ const Home = () => {
           <div className="hero-content">
             <h1>ग्रामपंचायत उसाटणे</h1>
             <p>आमच्या गावाचा सर्वांगीण विकास हेच आमचे ध्येय!</p>
-            <a href="/aboutus" className="hero-btn">अधिक माहिती</a>
+            <Link to="/aboutus" className="hero-btn">अधिक माहिती</Link>
           </div>
         </div>
       </section>
@@ -126,7 +131,7 @@ const Home = () => {
         
 
         {/* राज्य स्तराचे माननीय मंत्री व पदाधिकारी */}
-        <h3 className="state-title">माननीय मंत्री व पदाधिकारी</h3>
+        <h2 className="state-title">माननीय मंत्री व पदाधिकारी</h2>
         <div className="leaders-grid state-leaders-grid">
           {stateLeaders.map((leader, i) => (
             <div key={i} className="leader-card state-leader">

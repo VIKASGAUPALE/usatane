@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 // import './Footer.css';  // जर separate file हवी असेल तर uncomment करा, पण मी inline style दिलं आहे
 
 const Footer = () => {
@@ -11,10 +12,10 @@ const Footer = () => {
           <p>पंचायत समिती अंबरनाथ, जि. ठाणे</p>
           <p>ISO 9001:2015 प्रमाणित</p>
           <ul className="quick-links">
-            <li><a href="/aboutus">ग्रामपंचायत बद्दल</a></li>
-            <li><a href="/devlopment">विकास कामे</a></li>
-            <li><a href="/gallery">छायाचित्र</a></li>
-            <li><a href="/contact">संपर्क</a></li>
+            <li><Link to="/aboutus">ग्रामपंचायत बद्दल</Link></li>
+            <li><Link to="/devlopment">विकास कामे</Link></li>
+            <li><Link to="/gallery">छायाचित्र</Link></li>
+            <li><Link to="/contact">संपर्क</Link></li>
           </ul>
         </div>
 
@@ -42,7 +43,7 @@ const Footer = () => {
         <div className="footer-column contact-column">
           <h3>संपर्क</h3>
           <p>ग्रामपंचायत कार्यालय</p>
-          <p> <strong>9220345503 ||9870634041</strong></p>
+          <p><strong><a href="tel:+919082444299">9082444299</a></strong></p>
           <p>तांत्रिक समस्या साठी संपर्क -Helpline No: 7038278133</p>
         </div>
 

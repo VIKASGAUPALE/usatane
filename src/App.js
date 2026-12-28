@@ -3,6 +3,8 @@ import { useState } from "react";
 
 import Layout from "./components/Layout";
 import SplashScreen from "./components/SplashScreen";
+import SEO from "./components/SEO";
+import NotFound from "./components/NotFound";
 
 // Pages
 import Home from "./pages/Home";
@@ -23,18 +25,20 @@ function App() {
   const [showSplash, setShowSplash] = useState(true);
 
   return (
-    <Routes>
-      {showSplash ? (
-        <Route
-          path="*"
-          element={
-            <SplashScreen
-              onFinish={() => setShowSplash(false)}
-            />
-          }
-        />
-      ) : (
-        <>
+    <>
+      <SEO />
+      <Routes>
+        {showSplash ? (
+          <Route
+            path="*"
+            element={
+              <SplashScreen
+                onFinish={() => setShowSplash(false)}
+              />
+            }
+          />
+        ) : (
+          <>
           <Route
             path="/"
             element={
@@ -151,9 +155,19 @@ function App() {
               </Layout>
             }
           />
-        </>
-      )}
-    </Routes>
+
+            <Route
+              path="*"
+              element={
+                <Layout>
+                  <NotFound />
+                </Layout>
+              }
+            />
+          </>
+        )}
+      </Routes>
+    </>
   );
 }
 

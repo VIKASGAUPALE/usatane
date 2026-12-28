@@ -82,7 +82,7 @@ const VikasKame = () => {
 
   return (
     <div className="vikas-container">
-      <h2 className="vikas-title">🏗 विकास कामे (Development Works)</h2>
+      <h1 className="vikas-title">🏗 विकास कामे (Development Works)</h1>
       <div className="vikas-grid">
         {works.map((work, index) => (
           <div className="vikas-card" key={index}>
@@ -93,8 +93,12 @@ const VikasKame = () => {
                   src={work.image}
                   alt={work.title}
                   className="work-image"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
                   onError={(e) => {
-                    e.target.src = "https://via.placeholder.com/400x250/cccccc/666666?text=फोटो+उपलब्ध+नाही";
+                    e.target.src = "/images/sj1.jpg";
                     e.target.alt = "फोटो लोड झाला नाही";
                   }}
                 />

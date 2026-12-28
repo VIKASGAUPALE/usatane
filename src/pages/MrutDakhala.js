@@ -37,7 +37,7 @@ const MrutDakhala = () => {
 
   return (
     <div style={styles.container}>
-      <h2 style={styles.title}>मृत्यू दाखला (Death Certificate)</h2>
+      <h1 style={styles.title}>मृत्यू दाखला (Death Certificate)</h1>
       <p style={styles.description}>
         ग्रामपंचायतीकडून दिलेल्या मृत्यू प्रमाणपत्राची नोंद येथे केली जाते.
       </p>

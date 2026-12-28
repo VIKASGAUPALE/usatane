@@ -13,7 +13,7 @@ const Upsarpanch = () => {
           <div style={styles.logoCircle}>GP</div>
         </div>
         <div style={styles.title}>
-          <h1 style={styles.mainTitle}>ग्रामपंचायत </h1>
+          <h1 style={styles.mainTitle}>ग्रामपंचायत उसाटणे</h1>
           <p style={styles.subTitle}>पंचायत समिती अंबरनाथ| जिल्हा परिषद ठाणे</p>
           <p style={styles.timestamp}>अद्ययावत: {currentDate} | वेळ: {currentTime}</p>
         </div>
@@ -26,17 +26,21 @@ const Upsarpanch = () => {
           <div style={styles.photoContainer}>
             <img
               src={`${process.env.PUBLIC_URL}/images/upsarpanch.jpeg`}
-              alt="सन्माननीय उपसरपंच सौ..नीलिमा योगेश माढवी "
+              alt="ग्रामपंचायत उसाटणे उपसरपंच सौ. नीलिमा योगेश माढवी"
               style={styles.upsarpanchPhoto}
+              width="130"
+              height="130"
+              loading="lazy"
+              decoding="async"
             />
           </div>
           <div style={styles.profileInfo}>
             <h2 style={styles.upsarpanchName}>
-              सन्माननीय उपसरपंच:श्री. विशाल शंकर पाटील      
+              सन्माननीय उपसरपंच: सौ. नीलिमा योगेश माढवी
             </h2>
             <p style={styles.motto}>
               <strong>‘तुमचा अनुभव, माझ्या कामाची दिशा’</strong>
-              <h6>phone no :8468915692 </h6>
+              <span>कार्यालय संपर्क: 9082444299</span>
             </p>
           </div>
         </div>
@@ -46,7 +50,7 @@ const Upsarpanch = () => {
       <section style={styles.messageSection}>
         <h3 style={styles.sectionTitle}>उपसरपंचांचा संदेश</h3>
         <p style={styles.message}>
-          मी, <strong> श्री. विशाल शंकर पाटील </strong>,  ग्रामपंचायत उसाटणे  गावकऱ्यांशी <strong>सतत संवाद साधण्यावर</strong> विश्वास ठेवतो. उपसरपंच म्हणून, माझी जबाबदारी केवळ प्रशासकीय कामे पाहण्याची नाही, तर <em>प्रत्येक वयोगटातील नागरिकाच्या समस्या समजून घेऊन त्या सोडवण्याची</em> आहे.
+          मी, <strong>सौ. नीलिमा योगेश माढवी</strong>, ग्रामपंचायत उसाटणे गावकऱ्यांशी <strong>सतत संवाद साधण्यावर</strong> विश्वास ठेवते. उपसरपंच म्हणून, माझी जबाबदारी केवळ प्रशासकीय कामे पाहण्याची नाही, तर <em>प्रत्येक वयोगटातील नागरिकाच्या समस्या समजून घेऊन त्या सोडवण्याची</em> आहे.
         </p>
       </section>
 
@@ -93,7 +97,7 @@ const Upsarpanch = () => {
       {/* ===== फूटर ===== */}
       <footer style={styles.footer}>
         <p>© 2026 ग्रामपंचायत उसाटणे | सर्व हक्क राखीव</p>
-        <p>वेबसाइट: <a href="https://usatane.in" style={styles.link}>gpusatane</a></p>
+        <p>वेबसाइट: <a href="https://usatane.vercel.app/" style={styles.link}>usatane.vercel.app</a></p>
       </footer>
     </div>
   );

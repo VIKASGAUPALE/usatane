@@ -40,7 +40,7 @@ const Sarpanch = () => {
             </h2>
             <p style={styles.motto}>
               <strong>‘प्रत्येक नागरिकाच्या आवाजाला महत्त्व’</strong>
-              <h6>phone no :9082444299</h6>
+              <span>कार्यालय संपर्क: 9082444299</span>
             </p>
           </div>
         </div>
@@ -127,8 +127,8 @@ const Sarpanch = () => {
         <p>© 2026  ग्रामपंचायत उसाटणे| सर्व हक्क राखीव</p>
         <p>
           वेबसाइट:{" "}
-          <a href="https://gpusatane.in" style={styles.link}>
-            gpusatane.in
+          <a href="https://usatane.vercel.app/" style={styles.link}>
+            usatane.vercel.app
           </a>
         </p>
       </footer>

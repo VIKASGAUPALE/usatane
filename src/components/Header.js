@@ -24,8 +24,8 @@ const Header = () => {
       <div className="top-bar">
         <div className="top-content">
           <span>ग्रामपंचायत उसाटणे | पंचायत समिती अंबरनाथ, जि. ठाणे</span>
-          <a href="tel: 9975977462" className="service-no">
-            Helpline no: 7038278133
+          <a href="tel:+919082444299" className="service-no">
+            कार्यालय संपर्क: 9082444299
           </a>
         </div>
       </div>
@@ -37,11 +37,14 @@ const Header = () => {
           <div className="header-left">
             <img 
               src="/images/sj1.jpg" 
-              alt="राष्ट्रीय चिन्ह" 
+              alt="ग्रामपंचायत उसाटणे राष्ट्रीय चिन्ह"
               className="emblem" 
+              width="72"
+              height="72"
+              fetchPriority="high"
             />
             <div className="title-box">
-              <h1>ग्रामपंचायत उसाटणे</h1>
+              <p className="site-title">ग्रामपंचायत उसाटणे</p>
               <h3>ISO 9001:2015 प्रमाणित</h3>
             </div>
           </div>
@@ -57,9 +60,13 @@ const Header = () => {
                 <img
                   key={i}
                   src={img}
-                  alt="महापुरुष"
+                  alt="ग्रामपंचायत उसाटणेचे मान्यवर"
                   className="personality-img glow-frame"
                   style={{ animationDelay: `${i * 0.2}s` }}
+                  width="62"
+                  height="62"
+                  loading="lazy"
+                  decoding="async"
                 />
               ))}
             </div>
@@ -184,7 +191,7 @@ const Header = () => {
           box-shadow: 0 6px 20px rgba(0, 31, 63, 0.3);
           text-align: center;
         }
-        .title-box h1 {
+        .title-box .site-title {
           margin: 0;
           font-size: 27px;
           font-weight: 800;
@@ -300,7 +307,7 @@ const Header = () => {
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
           }
           .nav-bar.open { display: flex; }
-          .title-box h1 { font-size: 22px; }
+          .title-box .site-title { font-size: 22px; }
           .emblem { height: 58px; }
           .header-inner { flex-wrap: wrap; }
         }

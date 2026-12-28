@@ -32,7 +32,7 @@ const Contact = () => {
     <div className="contact-page">
       {/* Contact Info Section */}
       <section className="contact-info-section">
-        <h2 className="section-title">संपर्क माहिती</h2>
+        <h1 className="section-title">संपर्क माहिती</h1>
         <div className="info-cards">
           <div className="info-card address-card">
             <div className="card-icon">📍</div>
@@ -40,22 +40,17 @@ const Contact = () => {
             <p>
               ग्रामपंचायत उसाटणे <br />
               पंचायत समिती अंबरनाथ, जि. ठाणे <br />
-              महाराष्ट्र – 442201
+              महाराष्ट्र – 421312
             </p>
           </div>
 
           <div className="info-card phone-card">
             <div className="card-icon">📞</div>
             <h3>फोन / हेल्पलाइन</h3>
-            <p>9082444299||9220345503</p>
+            <p><a href="tel:+919082444299">9082444299</a></p>
             <p>सकाळी ९:०० ते दुपारी ५:००</p>
           </div>
 
-          <div className="info-card email-card">
-            <div className="card-icon">✉️</div>
-            <h3>ई-मेल</h3>
-            <p>--@gmail.com</p>
-          </div>
         </div>
       </section>
 
@@ -80,7 +75,7 @@ const Contact = () => {
       {/* Contact Form Section */}
       <section className="contact-form-section">
         <div className="form-container">
-          <h1 className="form-heading">📞 संपर्क करा</h1>
+          <h2 className="form-heading">📞 संपर्क करा</h2>
           <p className="form-subheading">
             तुमचे प्रश्न, सूचना आणि अभिप्राय आमच्यासाठी महत्त्वाचे आहेत.
           </p>

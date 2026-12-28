@@ -8,9 +8,8 @@ const GramsevakPage = () => {
     posting: "ग्रामपंचायत उसाटणे",
     taluka: "अंबरनाथ",
     district: "ठाणे",
-    pincode: "--",
-    contact: "9220345503",
-    email: "@gmail.com",
+    pincode: "421312",
+    contact: "9082444299",
     photo: `${process.env.PUBLIC_URL}/images/sachiv.jpeg`,
   };
 
@@ -18,15 +17,22 @@ const GramsevakPage = () => {
     <div className="gs-container">
       {/* ===== Top Header ===== */}
       <div className="gs-header">
-        <div className="gs-title">
+        <h1 className="gs-title">
           ग्रामपंचायत उसाटणे  
           <span>पंचायत समिती अंबरनाथ | जिल्हा ठाणे</span>
-        </div>
+        </h1>
       </div>
 
       {/* ===== Officer Card ===== */}
       <div className="gs-officer-card">
-        <img src={officer.photo} alt="Gramsevak" />
+        <img
+          src={officer.photo}
+          alt="ग्रामपंचायत उसाटणेचे ग्रामसेवक श्री. प्रदीप भास्कर केदार"
+          width="90"
+          height="110"
+          loading="lazy"
+          decoding="async"
+        />
         <div>
           <h2>{officer.name}</h2>
           <p className="designation">{officer.designation}</p>
@@ -44,7 +50,6 @@ const GramsevakPage = () => {
           <Info label="तालुका" value={officer.taluka} />
           <Info label="जिल्हा" value={officer.district} />
           <Info label="पिनकोड" value={officer.pincode} />
-          <Info label="ई-मेल" value={officer.email} />
         </div>
       </section>
 
@@ -84,8 +89,8 @@ const GramsevakPage = () => {
         सदर माहिती <b>महाराष्ट्र नागरी सेवा नियम १९८१</b> नुसार तयार करण्यात आली आहे.
         <br />
         © जिल्हा परिषद ठाणे | ग्रामविकास विभाग
-        <a href="https://gpusatane.in" >
-            gpusatane.in
+        <a href="https://usatane.vercel.app/" >
+            usatane.vercel.app
           </a>
       </div>
     </div>
