@@ -1,29 +1,101 @@
 {
-  "redirects": [
+  "rewrites": [
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "gp-usatane.in"
-        }
-      ],
-      "destination": "https://usatane.vercel.app/:path*",
-      "permanent": true
+      "source": "/aboutus",
+      "destination": "/aboutus/index.html"
     },
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.gp-usatane.in"
-        }
-      ],
-      "destination": "https://usatane.vercel.app/:path*",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
+      "source": "/aboutus/",
+      "destination": "/aboutus/index.html"
+    },
+    {
+      "source": "/sarpanch",
+      "destination": "/sarpanch/index.html"
+    },
+    {
+      "source": "/sarpanch/",
+      "destination": "/sarpanch/index.html"
+    },
+    {
+      "source": "/upsarpanch",
+      "destination": "/upsarpanch/index.html"
+    },
+    {
+      "source": "/upsarpanch/",
+      "destination": "/upsarpanch/index.html"
+    },
+    {
+      "source": "/sachiv",
+      "destination": "/sachiv/index.html"
+    },
+    {
+      "source": "/sachiv/",
+      "destination": "/sachiv/index.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/gallery/index.html"
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/gallery/index.html"
+    },
+    {
+      "source": "/mrut-dakhala",
+      "destination": "/mrut-dakhala/index.html"
+    },
+    {
+      "source": "/mrut-dakhala/",
+      "destination": "/mrut-dakhala/index.html"
+    },
+    {
+      "source": "/janm-dakhala",
+      "destination": "/janm-dakhala/index.html"
+    },
+    {
+      "source": "/janm-dakhala/",
+      "destination": "/janm-dakhala/index.html"
+    },
+    {
+      "source": "/vivah-dakhala",
+      "destination": "/vivah-dakhala/index.html"
+    },
+    {
+      "source": "/vivah-dakhala/",
+      "destination": "/vivah-dakhala/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/team",
+      "destination": "/team/index.html"
+    },
+    {
+      "source": "/team/",
+      "destination": "/team/index.html"
+    },
+    {
+      "source": "/devlopment",
+      "destination": "/devlopment/index.html"
+    },
+    {
+      "source": "/devlopment/",
+      "destination": "/devlopment/index.html"
+    },
+    {
+      "source": "/namuna",
+      "destination": "/namuna/index.html"
+    },
+    {
+      "source": "/namuna/",
+      "destination": "/namuna/index.html"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"

@@ -2,6 +2,13 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## SEO metadata
+
+Page titles, descriptions, and breadcrumb labels are maintained in
+`src/seo/seoConfig.json`. The production build prerenders those values and
+canonical URLs into each route's HTML so crawlers receive page-specific
+metadata before the React app runs.
+
 ## Available Scripts
 
 In the project directory, you can run:
